@@ -14,7 +14,7 @@ Rather than relying on uniform, one-size-fits-all promotions, unsupervised machi
 ├── Project1_dataset.xlsx                      # Input dataset (8,500 customers x 18 features)
 ├── customer_segments_output.csv               # Final customer-to-segment assignments & KPIs
 ├── requirements.txt                           # Python dependencies for reproducibility
-└── presentation/                              # 10-minute presentation slides (3 Dec 2026)
+└── presentation/                              # presentation slides
 ```
 
 ---
