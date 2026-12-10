@@ -1,0 +1,179 @@
+{
+  "baselines_val": {
+    "Dummy (Most Frequent)": {
+      "val_accuracy": 0.1,
+      "val_macro_f1": 0.0182,
+      "train_time_sec": 0.02,
+      "val_infer_time_sec": 0.001
+    },
+    "Logistic Regression": {
+      "val_accuracy": 0.8596,
+      "val_macro_f1": 0.8591,
+      "train_time_sec": 113.56,
+      "val_infer_time_sec": 0.059
+    },
+    "Random Forest (200 trees)": {
+      "val_accuracy": 0.8857,
+      "val_macro_f1": 0.8847,
+      "train_time_sec": 66.08,
+      "val_infer_time_sec": 0.602
+    },
+    "k-NN (k=5, Euclidean)": {
+      "val_accuracy": 0.8595,
+      "val_macro_f1": 0.8591,
+      "train_time_sec": 0.03,
+      "val_infer_time_sec": 24.428
+    }
+  },
+  "sanity_checks": {
+    "expected_initial_loss": 2.3026,
+    "observed_initial_loss": 2.5469,
+    "gradient_norms_nonzero": true,
+    "tiny_batch_final_loss": 2.9e-05,
+    "tiny_batch_final_acc": 1.0
+  },
+  "mlp_experiments_val": {
+    "MLP-1 (Shallow 128)": {
+      "params": 101770,
+      "epochs_ran": 18,
+      "best_val_loss": 0.3275,
+      "best_val_acc": 0.8887,
+      "best_val_f1": 0.8871,
+      "train_time_sec": 57.17
+    },
+    "MLP-2 (Deep 256-128)": {
+      "params": 235146,
+      "epochs_ran": 12,
+      "best_val_loss": 0.3135,
+      "best_val_acc": 0.8875,
+      "best_val_f1": 0.8866,
+      "train_time_sec": 53.99
+    },
+    "MLP-3 (Wide 512-256-128)": {
+      "params": 567434,
+      "epochs_ran": 12,
+      "best_val_loss": 0.3206,
+      "best_val_acc": 0.8907,
+      "best_val_f1": 0.8901,
+      "train_time_sec": 101.76
+    },
+    "MLP-4 (+Dropout 0.3 & L2)": {
+      "params": 567434,
+      "epochs_ran": 23,
+      "best_val_loss": 0.3703,
+      "best_val_acc": 0.8937,
+      "best_val_f1": 0.8927,
+      "train_time_sec": 204.99
+    },
+    "MLP-5 (+BatchNorm & LR Sched)": {
+      "params": 570122,
+      "epochs_ran": 26,
+      "best_val_loss": 0.3586,
+      "best_val_acc": 0.9058,
+      "best_val_f1": 0.9054,
+      "train_time_sec": 289.1
+    }
+  },
+  "final_test_comparison": {
+    "MLP-5 (+BatchNorm & LR Sched)": {
+      "test_accuracy": 0.8939,
+      "test_macro_f1": 0.8933,
+      "test_infer_time_sec": 2.44
+    },
+    "Dummy (Most Frequent)": {
+      "test_accuracy": 0.1,
+      "test_macro_f1": 0.0182,
+      "test_infer_time_sec": 0.017
+    },
+    "Logistic Regression": {
+      "test_accuracy": 0.8387,
+      "test_macro_f1": 0.8378,
+      "test_infer_time_sec": 0.351
+    },
+    "Random Forest (200 trees)": {
+      "test_accuracy": 0.875,
+      "test_macro_f1": 0.8737,
+      "test_infer_time_sec": 1.244
+    },
+    "k-NN (k=5, Euclidean)": {
+      "test_accuracy": 0.8496,
+      "test_macro_f1": 0.849,
+      "test_infer_time_sec": 20.416
+    }
+  },
+  "per_class_test_report": {
+    "T-shirt/top": {
+      "precision": 0.815813953488372,
+      "recall": 0.877,
+      "f1-score": 0.8453012048192771,
+      "support": 1000.0
+    },
+    "Trouser": {
+      "precision": 0.9938900203665988,
+      "recall": 0.976,
+      "f1-score": 0.9848637739656912,
+      "support": 1000.0
+    },
+    "Pullover": {
+      "precision": 0.7981042654028436,
+      "recall": 0.842,
+      "f1-score": 0.8194647201946472,
+      "support": 1000.0
+    },
+    "Dress": {
+      "precision": 0.8855185909980431,
+      "recall": 0.905,
+      "f1-score": 0.8951533135509396,
+      "support": 1000.0
+    },
+    "Coat": {
+      "precision": 0.8360488798370672,
+      "recall": 0.821,
+      "f1-score": 0.8284561049445005,
+      "support": 1000.0
+    },
+    "Sandal": {
+      "precision": 0.9541463414634146,
+      "recall": 0.978,
+      "f1-score": 0.965925925925926,
+      "support": 1000.0
+    },
+    "Shirt": {
+      "precision": 0.7573363431151241,
+      "recall": 0.671,
+      "f1-score": 0.711558854718982,
+      "support": 1000.0
+    },
+    "Sneaker": {
+      "precision": 0.9571865443425076,
+      "recall": 0.939,
+      "f1-score": 0.9480060575466935,
+      "support": 1000.0
+    },
+    "Bag": {
+      "precision": 0.9758308157099698,
+      "recall": 0.969,
+      "f1-score": 0.9724034119417962,
+      "support": 1000.0
+    },
+    "Ankle boot": {
+      "precision": 0.9619619619619619,
+      "recall": 0.961,
+      "f1-score": 0.961480740370185,
+      "support": 1000.0
+    },
+    "accuracy": 0.8939,
+    "macro avg": {
+      "precision": 0.8935837716685903,
+      "recall": 0.8939,
+      "f1-score": 0.8932614107978638,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.8935837716685903,
+      "recall": 0.8939,
+      "f1-score": 0.8932614107978639,
+      "support": 10000.0
+    }
+  }
+}
