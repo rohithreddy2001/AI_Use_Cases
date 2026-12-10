@@ -3,26 +3,26 @@
     "Dummy (Most Frequent)": {
       "val_accuracy": 0.1,
       "val_macro_f1": 0.0182,
-      "train_time_sec": 0.02,
-      "val_infer_time_sec": 0.001
+      "train_time_sec": 0.01,
+      "val_infer_time_sec": 0.004
     },
     "Logistic Regression": {
-      "val_accuracy": 0.8596,
+      "val_accuracy": 0.8595,
       "val_macro_f1": 0.8591,
-      "train_time_sec": 113.56,
-      "val_infer_time_sec": 0.059
+      "train_time_sec": 51.13,
+      "val_infer_time_sec": 0.077
     },
     "Random Forest (200 trees)": {
       "val_accuracy": 0.8857,
       "val_macro_f1": 0.8847,
-      "train_time_sec": 66.08,
-      "val_infer_time_sec": 0.602
+      "train_time_sec": 45.7,
+      "val_infer_time_sec": 0.824
     },
     "k-NN (k=5, Euclidean)": {
       "val_accuracy": 0.8595,
       "val_macro_f1": 0.8591,
-      "train_time_sec": 0.03,
-      "val_infer_time_sec": 24.428
+      "train_time_sec": 0.08,
+      "val_infer_time_sec": 17.737
     }
   },
   "sanity_checks": {
@@ -35,144 +35,144 @@
   "mlp_experiments_val": {
     "MLP-1 (Shallow 128)": {
       "params": 101770,
-      "epochs_ran": 18,
-      "best_val_loss": 0.3275,
-      "best_val_acc": 0.8887,
-      "best_val_f1": 0.8871,
-      "train_time_sec": 57.17
+      "epochs_ran": 17,
+      "best_val_loss": 0.311,
+      "best_val_acc": 0.8893,
+      "best_val_f1": 0.8898,
+      "train_time_sec": 28.39
     },
     "MLP-2 (Deep 256-128)": {
       "params": 235146,
-      "epochs_ran": 12,
-      "best_val_loss": 0.3135,
-      "best_val_acc": 0.8875,
-      "best_val_f1": 0.8866,
-      "train_time_sec": 53.99
+      "epochs_ran": 13,
+      "best_val_loss": 0.3213,
+      "best_val_acc": 0.8844,
+      "best_val_f1": 0.8851,
+      "train_time_sec": 37.99
     },
     "MLP-3 (Wide 512-256-128)": {
       "params": 567434,
       "epochs_ran": 12,
-      "best_val_loss": 0.3206,
-      "best_val_acc": 0.8907,
-      "best_val_f1": 0.8901,
-      "train_time_sec": 101.76
+      "best_val_loss": 0.3106,
+      "best_val_acc": 0.8908,
+      "best_val_f1": 0.8903,
+      "train_time_sec": 51.01
     },
     "MLP-4 (+Dropout 0.3 & L2)": {
       "params": 567434,
-      "epochs_ran": 23,
-      "best_val_loss": 0.3703,
-      "best_val_acc": 0.8937,
-      "best_val_f1": 0.8927,
-      "train_time_sec": 204.99
+      "epochs_ran": 32,
+      "best_val_loss": 0.3675,
+      "best_val_acc": 0.8976,
+      "best_val_f1": 0.8976,
+      "train_time_sec": 146.92
     },
     "MLP-5 (+BatchNorm & LR Sched)": {
       "params": 570122,
-      "epochs_ran": 26,
-      "best_val_loss": 0.3586,
-      "best_val_acc": 0.9058,
-      "best_val_f1": 0.9054,
-      "train_time_sec": 289.1
+      "epochs_ran": 33,
+      "best_val_loss": 0.3663,
+      "best_val_acc": 0.9073,
+      "best_val_f1": 0.9073,
+      "train_time_sec": 172.51
     }
   },
   "final_test_comparison": {
     "MLP-5 (+BatchNorm & LR Sched)": {
-      "test_accuracy": 0.8939,
-      "test_macro_f1": 0.8933,
-      "test_infer_time_sec": 2.44
+      "test_accuracy": 0.9003,
+      "test_macro_f1": 0.9001,
+      "test_infer_time_sec": 0.846
     },
     "Dummy (Most Frequent)": {
       "test_accuracy": 0.1,
       "test_macro_f1": 0.0182,
-      "test_infer_time_sec": 0.017
+      "test_infer_time_sec": 0.001
     },
     "Logistic Regression": {
-      "test_accuracy": 0.8387,
-      "test_macro_f1": 0.8378,
-      "test_infer_time_sec": 0.351
+      "test_accuracy": 0.8383,
+      "test_macro_f1": 0.8374,
+      "test_infer_time_sec": 0.099
     },
     "Random Forest (200 trees)": {
       "test_accuracy": 0.875,
       "test_macro_f1": 0.8737,
-      "test_infer_time_sec": 1.244
+      "test_infer_time_sec": 0.724
     },
     "k-NN (k=5, Euclidean)": {
       "test_accuracy": 0.8496,
       "test_macro_f1": 0.849,
-      "test_infer_time_sec": 20.416
+      "test_infer_time_sec": 17.483
     }
   },
   "per_class_test_report": {
     "T-shirt/top": {
-      "precision": 0.815813953488372,
-      "recall": 0.877,
-      "f1-score": 0.8453012048192771,
+      "precision": 0.852589641434263,
+      "recall": 0.856,
+      "f1-score": 0.8542914171656687,
       "support": 1000.0
     },
     "Trouser": {
-      "precision": 0.9938900203665988,
-      "recall": 0.976,
-      "f1-score": 0.9848637739656912,
+      "precision": 0.9938837920489296,
+      "recall": 0.975,
+      "f1-score": 0.9843513377082281,
       "support": 1000.0
     },
     "Pullover": {
-      "precision": 0.7981042654028436,
-      "recall": 0.842,
-      "f1-score": 0.8194647201946472,
+      "precision": 0.8443051201671892,
+      "recall": 0.808,
+      "f1-score": 0.8257537046499744,
       "support": 1000.0
     },
     "Dress": {
-      "precision": 0.8855185909980431,
-      "recall": 0.905,
-      "f1-score": 0.8951533135509396,
+      "precision": 0.8822412155745489,
+      "recall": 0.929,
+      "f1-score": 0.9050170482221139,
       "support": 1000.0
     },
     "Coat": {
-      "precision": 0.8360488798370672,
-      "recall": 0.821,
-      "f1-score": 0.8284561049445005,
+      "precision": 0.8351648351648352,
+      "recall": 0.836,
+      "f1-score": 0.8355822088955522,
       "support": 1000.0
     },
     "Sandal": {
-      "precision": 0.9541463414634146,
-      "recall": 0.978,
-      "f1-score": 0.965925925925926,
+      "precision": 0.9747729566094854,
+      "recall": 0.966,
+      "f1-score": 0.9703666499246609,
       "support": 1000.0
     },
     "Shirt": {
-      "precision": 0.7573363431151241,
-      "recall": 0.671,
-      "f1-score": 0.711558854718982,
+      "precision": 0.7447023208879919,
+      "recall": 0.738,
+      "f1-score": 0.7413360120542442,
       "support": 1000.0
     },
     "Sneaker": {
-      "precision": 0.9571865443425076,
-      "recall": 0.939,
-      "f1-score": 0.9480060575466935,
+      "precision": 0.9245283018867925,
+      "recall": 0.98,
+      "f1-score": 0.9514563106796117,
       "support": 1000.0
     },
     "Bag": {
-      "precision": 0.9758308157099698,
-      "recall": 0.969,
-      "f1-score": 0.9724034119417962,
+      "precision": 0.9721669980119284,
+      "recall": 0.978,
+      "f1-score": 0.9750747756729811,
       "support": 1000.0
     },
     "Ankle boot": {
-      "precision": 0.9619619619619619,
-      "recall": 0.961,
-      "f1-score": 0.961480740370185,
+      "precision": 0.9801255230125523,
+      "recall": 0.937,
+      "f1-score": 0.9580777096114519,
       "support": 1000.0
     },
-    "accuracy": 0.8939,
+    "accuracy": 0.9003,
     "macro avg": {
-      "precision": 0.8935837716685903,
-      "recall": 0.8939,
-      "f1-score": 0.8932614107978638,
+      "precision": 0.9004480704798515,
+      "recall": 0.9003,
+      "f1-score": 0.9001307174584486,
       "support": 10000.0
     },
     "weighted avg": {
-      "precision": 0.8935837716685903,
-      "recall": 0.8939,
-      "f1-score": 0.8932614107978639,
+      "precision": 0.9004480704798516,
+      "recall": 0.9003,
+      "f1-score": 0.9001307174584489,
       "support": 10000.0
     }
   }
