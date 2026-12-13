@@ -1,0 +1,6 @@
+gymnasium[classic-control]>=1.0
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+imageio>=2.28
