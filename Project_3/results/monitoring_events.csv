@@ -1,0 +1,9 @@
+episode,event,detail
+300,drift,position sensor offset -0.10 (unknown to the system)
+333,alert,avg episode length 162.7 > 162.5 (baseline +25%)
+333,safe_mode,rule-based fallback takes over; on-call engineer paged
+333,diagnosis,"engine force 0.001000 (nominal 0.001000), sensor offset -0.100"
+333,validation_gate,"A: recalibrate sensor (v1 + calibration): success 1.00, avg steps 130.0 -> PASS"
+333,validation_gate,"B: retrain on drifted data (v2): success 1.00, avg steps 122.3 -> PASS"
+333,decision,chosen fix: A: recalibrate sensor (v1 + calibration) (sensor fault diagnosed -> fix the root cause)
+433,deploy_fix,A: recalibrate sensor (v1 + calibration) deployed after canary; monitor window reset
