@@ -1,0 +1,4 @@
+method,seeds,success_rate_mean,success_rate_std,mean_reward_mean,mean_reward_std,mean_length_mean,mean_length_std
+Q-learning,5,0.994,0.008944271909999173,-127.676,5.423931231127472,127.676,5.423931231127472
+Rule-based,1,1.0,0.0,-119.47,0.0,119.47,0.0
+Random,1,0.0,0.0,-200.0,0.0,200.0,0.0
